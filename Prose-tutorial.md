@@ -21,5 +21,8 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 * Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
-* Go to the WitnessFunctions class and implement the missing ones. 
+* Go to the WitnessFunctions class and implement the missing ones.
 
+* Make the test case pass  
+
+4. The completed code for this part of the tutorial can be found in the branch "part1-complete"
