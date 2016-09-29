@@ -4,9 +4,7 @@ In this tutorial, we will learn how to synthesize programs for learning string t
  
 ## Part 1: Writing your first witness function
 
-1. Checkout the "part1" branch. 
-
-There are 4 important components in this branch: 
+1. Checkout the "part1" branch. There are 4 important components in this branch: 
 
 * ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations
 
