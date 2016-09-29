@@ -6,13 +6,13 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 1. Checkout the "part1" branch. There are 4 important components in this branch: 
 
-** ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations
++ ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations
 
-** ProseTutorial/Semantics.cs - It contains the semantics of our DSL
++ ProseTutorial/Semantics.cs - It contains the semantics of our DSL
 
-** ProseTutorial/WitnessFunctions.cs - It contains the witness functions used by Prose to learn programs using examples
++ ProseTutorial/WitnessFunctions.cs - It contains the witness functions used by Prose to learn programs using examples
 
-** ProseTutorial/SubstringTest.cs - It contains test cases that we will use to guide the tutorial. 
++ ProseTutorial/SubstringTest.cs - It contains test cases that we will use to guide the tutorial. 
 
 
 1. Run the testcase "TestSubstringProgram". It should pass. This test case shows how to manually write a program in our DSL and then use this program to extract a substring from an input string. 
