@@ -2,15 +2,15 @@ Welcome to the prose-tutorial wiki!
 
 In this tutorial, we will learn how to synthesize programs for learning string transformations. 
  
-## Part 1: Writing your first witness function
+## Part 1: Writing your first witness function.
 
 1. Checkout the "part1" branch. There are 4 important components in this branch: 
 
-+ ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations
++ ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations.
 
-+ ProseTutorial/Semantics.cs - It contains the semantics of our DSL
++ ProseTutorial/Semantics.cs - It contains the semantics of our DSL.
 
-+ ProseTutorial/WitnessFunctions.cs - It contains the witness functions used by Prose to learn programs using examples
++ ProseTutorial/WitnessFunctions.cs - It contains the witness functions used by Prose to learn programs using examples.
 
 + ProseTutorial/SubstringTest.cs - It contains test cases that we will use to guide the tutorial. 
 
@@ -23,6 +23,18 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 + Go to the WitnessFunctions class and implement the missing ones.
 
-+ Make the test case pass  
++ Make the test case pass.  
 
-4. The completed code for this part of the tutorial can be found in the branch "part1-complete"
++ Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
+
+4. The completed code for this part of the tutorial can be found in the branch "part1-complete".
+
+## Part 2: Supporting regular expressions.
+
+1. Checkout the branch "part2". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
+
++ Run the test case "TestLearnSubstring". The test will fail because we did not implement the witness function for the RelPos operator. You should implement this function.
+
++ make the test case pass.
+
+2. The completed code for this part of the tutorial can be found in the branch "part2-complete".
