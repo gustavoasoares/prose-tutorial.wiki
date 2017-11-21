@@ -6,22 +6,22 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 1. Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select .Net Desktop Development in the installation wizard) 
 
-2. Clone this repository
+2. Clone this repository: git clone https://github.com/gustavoasoares/prose-tutorial.wiki.git
+
+3. Open the project solution (ProseTutorial.sln) in Visual Studio. 
  
 ## Part 1: Writing your first witness function.
 
-1. Checkout the "part1" branch. There are 4 important components in this branch: 
+1. Checkout the "prose-4-part1" branch. There are 4 important components in this branch: 
 
-+ ProseTutorial/grammar/substring.grammar - It contains the syntax of the DSL that represents string transformations.
++ ProseTutorial/grammar/substring.grammar - The syntax of the DSL that represents string transformations.
 
-+ ProseTutorial/Semantics.cs - It contains the semantics of our DSL.
++ ProseTutorial/Semantics.cs - The semantics of our DSL.
 
-+ ProseTutorial/WitnessFunctions.cs - It contains the witness functions used by Prose to learn programs using examples.
++ ProseTutorial/WitnessFunctions.cs - Witness functions used by Prose to learn programs using examples.
 
-+ ProseTutorial/SubstringTest.cs - It contains test cases that we will use to guide the tutorial. 
++ ProseTutorial/SubstringTest.cs - Test cases that we will use to guide the tutorial. 
 
-
-2. Run the testcase "TestSubstringProgram". It should pass. This test case shows how to manually write a program in our DSL and then use this program to extract a substring from an input string. 
 
 3. Run the testcase "TestLearnSubstringSingleExample". It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
