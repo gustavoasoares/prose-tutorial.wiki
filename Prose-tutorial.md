@@ -6,7 +6,12 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 1. Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select .Net Desktop Development in the installation wizard) 
 
-2. Clone this repository: git clone https://github.com/gustavoasoares/prose-tutorial.wiki.git
+2. Clone this repository: 
+
+```
+git clone https://github.com/gustavoasoares/prose-tutorial.wiki.git
+cd prose-tutorial
+```
 
 3. Open the project solution (ProseTutorial.sln) in Visual Studio. 
  
