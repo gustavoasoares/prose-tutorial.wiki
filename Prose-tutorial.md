@@ -1,6 +1,12 @@
 Welcome to the prose-tutorial wiki!
 
 In this tutorial, we will learn how to synthesize programs for learning string transformations. 
+
+## Part 0: Set up.
+
+1. Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (You can use the default configuration) 
+
+2. Clone this repository
  
 ## Part 1: Writing your first witness function.
 
