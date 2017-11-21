@@ -35,7 +35,7 @@ There are 4 important components in this branch:
 + ProseTutorial/SubstringTest.cs - Test cases that we will use to guide the tutorial. 
 
 
-3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringSingleExample" (). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
+3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringSingleExample" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
 + Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
@@ -45,7 +45,7 @@ There are 4 important components in this branch:
 
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-4. The completed code for this part of the tutorial can be found in the branch "part1-complete".
+4. The completed code for this part of the tutorial can be found in the branch "prose-4-part1-complete".
 
 ## Part 2: Supporting regular expressions.
 
