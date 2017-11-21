@@ -9,15 +9,22 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 2. Clone this repository: 
 
 ```
-git clone https://github.com/gustavoasoares/prose-tutorial.wiki.git
+https://github.com/gustavoasoares/prose-tutorial.git
 cd prose-tutorial
 ```
 
-3. Open the project solution (ProseTutorial.sln) in Visual Studio. 
+3. Open the project solution (ProseTutorial.sln) in Visual Studio.
+
+4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
  
 ## Part 1: Writing your first witness function.
 
-1. Checkout the "prose-4-part1" branch. There are 4 important components in this branch: 
+1. Checkout the "prose-4-part1" branch. 
+```
+git checkout prose-4-part1
+```
+
+There are 4 important components in this branch: 
 
 + ProseTutorial/grammar/substring.grammar - The syntax of the DSL that represents string transformations.
 
@@ -28,7 +35,7 @@ cd prose-tutorial
 + ProseTutorial/SubstringTest.cs - Test cases that we will use to guide the tutorial. 
 
 
-3. Run the testcase "TestLearnSubstringSingleExample". It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
+3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringSingleExample" (). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
 + Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
