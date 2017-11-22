@@ -17,14 +17,14 @@ cd prose-tutorial
 
 4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
  
-## Part 1: Writing your first witness function.
+## Part 1a: Writing your first witness function.
 
-1. Checkout the "prose-4-part1" branch. 
+1. Checkout the "substring-part1a" branch. 
 ```
-git checkout prose-4-part1
+git checkout substring-part1a
 ```
 
-There are 4 important components in this branch: 
+The solution 'ProseTutorial' contains tree projects. The first project, ProseTutorial, contains the components that you should implement to perform inductive synthesis using PROSE: 
 
 + ProseTutorial/grammar/substring.grammar - The syntax of the DSL that represents string transformations.
 
@@ -32,7 +32,7 @@ There are 4 important components in this branch:
 
 + ProseTutorial/WitnessFunctions.cs - Witness functions used by Prose to learn programs using examples.
 
-+ ProseTutorial/SubstringTest.cs - Test cases that we will use to guide the tutorial. 
+The second project, ProseTutorial.Tests, contains the SubstringTest.cs file. - Test cases that we will use to guide the tutorial. 
 
 
 3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringSingleExample" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
