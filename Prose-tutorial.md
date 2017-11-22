@@ -91,7 +91,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 ## Part 2: Supporting regular expressions.
 
-1. Checkout the branch "prose-4-part2". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
+1. Checkout the branch "substring-part2". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
 
 + Run the test case "TestLearnSubstringTwoExamples". The test will fail because we did not implement the witness function for the RelPos operator. You should implement this function.
 
@@ -99,15 +99,9 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 + Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to ranking the programs that satisfy the examples in order to select a more robust program. 
 
-2. The completed code for this part of the tutorial can be found in the branch "prose-4-part2-complete".
++ Modify the ranking functions in RankingScore.cs to make the test pass. The idea is to prefer RelPos to AbsPos. 
 
-## Part 3: Ranking.
-
-1. Checkout the branch "prose-4-part3".
-
-+ Modify the ranking functions in RankingScore.cs to make the test pass. 
-
-2. The completed code for this part of the tutorial can be found in the branch "prose-4-part3-complete".
+2. The completed code for this part of the tutorial can be found in the branch "substring-part2-complete".
 
 
 
