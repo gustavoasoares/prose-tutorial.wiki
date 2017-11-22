@@ -56,9 +56,38 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
++ Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
+
+5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
+
+## Part 1b: Supporting negative positions and ranking.
+
+1. Checkout the branch "substring-part1b". 
+
+2. The AbsPos operator refers to the 𝑘𝑡ℎ index in a given string from the left side.
+
++ Edit the semantics of this operator to make it also refers to the 𝑘𝑡ℎ index in a given string from the right side, if the integer constant 𝑘 is negative. 
+
++ Update the witness functions to reflect this change. 
+
++ After making these changes, your system should be able to synthesize the following program:
+
+```
+Substring(v, AbsPos(v, 2), AbsPos(v, -2))
+```
++ The test case TestLearnSubstringNegativeAbsPos should pass.  
+
+3. Notice that it was necessary two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
+
++ Implement a ranking function in the RankingScore.cs file to make this test case pass. The idea is that your ranking function should prefer smaller absolute values than larger ones. 
+
++ Make the test TestLearnSubstringNegativeAbsPosRanking pass.
+
+ 
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-4. The completed code for this part of the tutorial can be found in the branch "prose-4-part1-complete".
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
+
 
 ## Part 2: Supporting regular expressions.
 
