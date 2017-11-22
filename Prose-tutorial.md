@@ -32,10 +32,9 @@ The solution 'ProseTutorial' contains tree projects. The first project, ProseTut
 
 + ProseTutorial/WitnessFunctions.cs - Witness functions used by Prose to learn programs using examples.
 
-The second project, ProseTutorial.Tests, contains the SubstringTest.cs file. - Test cases that we will use to guide the tutorial. 
+The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial in the SubstringTest.cs file. Finally, the ProseTutorialApp project contains a console application where you can provide new examples and inputs for the synthesis system that you will create. 
 
-
-3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringSingleExample" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
+3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringNegativeAbsPos" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
 + Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
@@ -43,6 +42,20 @@ The second project, ProseTutorial.Tests, contains the SubstringTest.cs file. - T
 
 + Make the test case pass.  
 
+4. Now that the test case is passing, you can also check which programs were synthesized and provide more inputs to the these programs. 
+
++ Open the Program.cs file in the ProseTutorialApp and the run it (Click on the Start button or press Ctrl + F10). 
+
++ Try to provide a new example for your system using a JSON object. Example: 
+
+```
+{"Examples" : [{"Input":"(Abhishek Udupa)","Output":"Abhishek Udupa"}]}
+```
+
++ The application will show the top 4 learned programs. Since our DSL is very small at this point, only one program is learned for this example: 
+```
+Substring(v, AbsPos(v, 2), AbsPos(v, 16))
+```
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
 4. The completed code for this part of the tutorial can be found in the branch "prose-4-part1-complete".
