@@ -97,19 +97,24 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 3. Notice that it was necessary two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
 
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
+
+## Part 1d: Ranking.
+
+1. Checkout the branch "substring-part1d".
+
 + Implement a ranking function in the RankingScore.cs file to make this test case pass. The idea is that your ranking function should prefer smaller absolute values than larger ones. 
 
 + Make the test TestLearnSubstringNegativeAbsPosRanking pass.
-
  
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
+2. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
 
 
-## Part 2: Supporting regular expressions.
+## Part 2a: Supporting regular expressions.
 
-1. Checkout the branch "substring-part2". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
+1. Checkout the branch "substring-part2a". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
 
 + Run the test case "TestLearnSubstringTwoExamples". The test will fail because we did not implement the witness function for the RelPos operator. You should implement this function.
 
@@ -117,9 +122,17 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 + Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to ranking the programs that satisfy the examples in order to select a more robust program. 
 
+2. The completed code for this part of the tutorial can be found in the branch "substring-part2a-complete".
+
+
+
+## Part 2b: Supporting regular expressions.
+
+1. Checkout the branch "substring-part2b". 
+
 + Modify the ranking functions in RankingScore.cs to make the test pass. The idea is to prefer RelPos to AbsPos. 
 
-2. The completed code for this part of the tutorial can be found in the branch "substring-part2-complete".
+2. The completed code for this part of the tutorial can be found in the branch "substring-part2b-complete".
 
 
 
