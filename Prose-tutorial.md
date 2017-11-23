@@ -57,11 +57,15 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task (extract the 3 character in the string), our synthesis engine fails to produce this program. Notice that the first example 5.5 -> 5 is ambiguous. 5 can come from the first character of the third one. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
+
+## Part 1b: Disjunctive specification.
+
 + Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
-## Part 1b: Supporting negative positions and ranking.
+## Part 1c: Supporting negative positions and ranking.
 
 1. Checkout the branch "substring-part1b". 
 
