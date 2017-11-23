@@ -38,12 +38,13 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 
 + Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
-+ Go to the WitnessFunctions class and implement the missing ones.
++ Go to the WitnessFunctions class and implement the missing ones. Follow the hints and the TODO comments to do so.
 
-+ Make the test case pass.  
++ Make sure the test case passes after the changes.  
 
 4. Now that the test case is passing, you can also check which programs were synthesized and provide more inputs to the these programs. 
 
++ Set the ProseTutorialApp as StartUp project (Right-click on the project name -> Set as StartUp project)
 + Open the Program.cs file in the ProseTutorialApp and the run it (Click on the Start button or press Ctrl + F10). 
 
 + Try to provide a new example for your system using a JSON object. Example: 
