@@ -57,7 +57,7 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
-+ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task (extract the 3 character in the string), our synthesis engine fails to produce this program. Notice that the first example 5.5 -> 5 is ambiguous. 5 can come from the first character of the third one. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task (extract the 3rd character in the string), our synthesis engine fails to produce this program. Notice that the first example 5.5 -> 5 is ambiguous. 5 can come from the first character of the third one. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
