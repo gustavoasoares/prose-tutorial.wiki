@@ -59,15 +59,28 @@ Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
 + Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task (extract the 3 character in the string), our synthesis engine fails to produce this program. Notice that the first example 5.5 -> 5 is ambiguous. 5 can come from the first character of the third one. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
 
+5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
+
 ## Part 1b: Disjunctive specification.
+
+1. Checkout the "substring-part1b" branch. 
+```
+git checkout substring-part1b
+```
+
+2. Update the witness functions of the substring positions to allow Disjunctive specification. 
+
++ Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
+
++ Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
 
 + Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
-5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
+5. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
 
 ## Part 1c: Supporting negative positions and ranking.
 
-1. Checkout the branch "substring-part1b". 
+1. Checkout the branch "substring-part1c". 
 
 2. The AbsPos operator refers to the 𝑘𝑡ℎ index in a given string from the left side.
 
@@ -91,7 +104,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
  
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-4. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
 
 
 ## Part 2: Supporting regular expressions.
