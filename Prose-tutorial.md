@@ -1,4 +1,4 @@
-Welcome to the prose-tutorial wiki!
+Welcome to the prose-tutorial wiki.
 
 In this tutorial, we will learn how to synthesize programs for learning string transformations. 
 
