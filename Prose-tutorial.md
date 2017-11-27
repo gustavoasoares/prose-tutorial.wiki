@@ -34,7 +34,7 @@ The solution 'ProseTutorial' contains tree projects. The first project, ProseTut
 
 The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial in the SubstringTest.cs file. Finally, the ProseTutorialApp project contains a console application where you can provide new examples and inputs for the synthesis system that you will create. 
 
-3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringNegativeAbsPos" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
+3. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringPositiveAbsPos" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
 + Prose cannot learn a substring program for this test case because we didn't implement all witness functions. 
 
@@ -50,7 +50,7 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 + Try to provide a new example for your system using a JSON object. Example: 
 
 ```
-{"Examples" : [{"Input":"(Abhishek Udupa)","Output":"Abhishek Udupa"}]}
+"(Abhishek Udupa)","Abhishek Udupa"
 ```
 
 + The application will show the top 4 learned programs. Since our DSL is very small at this point, only one program is learned for this example: 
@@ -74,11 +74,30 @@ git checkout substring-part1b
 
 + Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
 
+
 + Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
 3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
 
-## Part 1c: Supporting negative positions and ranking.
+## Part 1c: Conditional Witness Function.
+
+1. Checkout the "substring-part1b" branch. 
+```
+git checkout substring-part1b
+```
+
+2. Update the witness functions of the substring positions to allow Disjunctive specification. 
+
++ Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
+
++ Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
+
+
++ Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
+
+3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
+
+## Part 1d: Supporting negative positions and ranking.
 
 1. Checkout the branch "substring-part1c". 
 
