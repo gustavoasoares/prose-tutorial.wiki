@@ -57,7 +57,7 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
-+ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task (extract the 3rd character in the string), our synthesis engine fails to produce this program. Notice that the first example 5.5 -> 5 is ambiguous. 5 can come from the first character of the third one. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task, our synthesis engine fails to produce this program. Notice that the first example 16-Feb-2016 -> 16 is ambiguous. 16 can come from two different locations in the input string. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
@@ -75,15 +75,15 @@ git checkout substring-part1b
 + Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
 
 
-+ Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp". In this test case, we want to check if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test should fail because PROSE learns 4 instead of 2 programs. Some of these programs are invalid. Next we will see how to avoid them. 
 
 3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
 
 ## Part 1c: Conditional Witness Function.
 
-1. Checkout the "substring-part1b" branch. 
+1. Checkout the "substring-part1c" branch. 
 ```
-git checkout substring-part1b
+git checkout substring-part1c
 ```
 
 2. Update the witness functions of the substring positions to allow Disjunctive specification. 
