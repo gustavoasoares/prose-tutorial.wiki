@@ -99,7 +99,7 @@ git checkout substring-part1c
 
 ## Part 1d: Supporting negative positions and ranking.
 
-1. Checkout the branch "substring-part1c". 
+1. Checkout the branch "substring-part1d". 
 
 2. The AbsPos operator refers to the 𝑘𝑡ℎ index in a given string from the left side.
 
@@ -116,11 +116,11 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 3. Notice that it was necessary two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
 
-4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
 
-## Part 1d: Ranking.
+## Part 1e: Ranking.
 
-1. Checkout the branch "substring-part1d".
+1. Checkout the branch "substring-part1e".
 
 + Implement a ranking function in the RankingScore.cs file to make this test case pass. The idea is that your ranking function should prefer smaller absolute values than larger ones. 
 
@@ -128,7 +128,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
  
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-2. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
+2. The completed code for this part of the tutorial can be found in the branch "substring-part1e-complete".
 
 
 ## Part 2a: Supporting regular expressions.
@@ -145,7 +145,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 
 
-## Part 2b: Supporting regular expressions.
+## Part 2b: Ranking for regular expressions.
 
 1. Checkout the branch "substring-part2b". 
 
