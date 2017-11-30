@@ -61,43 +61,24 @@ Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
-## Part 1b: Disjunctive specification.
+## Part 1b: Disjunctive conditional specification.
 
 1. Checkout the "substring-part1b" branch. 
 ```
 git checkout substring-part1b
 ```
 
-2. Update the witness functions of the substring positions to allow Disjunctive specification. 
+2. Update the witness functions of the substring positions to allow Disjunctive conditional specification. 
 
 + Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
 
-+ Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
+Make sure that tests "TestLearnSubstringPositiveAbsPosSecOcurrence" and "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" pass. The test "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test should fail because PROSE learns 4 instead of 2 programs. Some of these programs are invalid. 
 
+3. Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
-+ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp". In this test case, we want to check if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test should fail because PROSE learns 4 instead of 2 programs. Some of these programs are invalid. Next we will see how to avoid them. 
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
 
-3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
-
-## Part 1c: Conditional Witness Function.
-
-1. Checkout the "substring-part1c" branch. 
-```
-git checkout substring-part1c
-```
-
-2. Update the witness functions of the substring positions to allow Disjunctive specification. 
-
-+ Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
-
-+ Make sure the test case 'TestLearnSubstringPositiveAbsPosSecOcurrence' passes after the changes.  
-
-
-+ Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
-
-3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
-
-## Part 1d: Supporting negative positions and ranking.
+## Part 1c: Supporting negative positions and ranking.
 
 1. Checkout the branch "substring-part1d". 
 
@@ -116,9 +97,9 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 3. Notice that it was necessary two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
 
-4. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
+4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
 
-## Part 1e: Ranking.
+## Part 1d: Ranking.
 
 1. Checkout the branch "substring-part1e".
 
@@ -128,7 +109,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
  
 + Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
-2. The completed code for this part of the tutorial can be found in the branch "substring-part1e-complete".
+2. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
 
 
 ## Part 2a: Supporting regular expressions.
