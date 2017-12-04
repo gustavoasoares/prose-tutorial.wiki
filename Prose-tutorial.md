@@ -28,13 +28,13 @@ git checkout substring-part1a
 
 The solution 'ProseTutorial' contains tree projects. The first project, ProseTutorial, contains the components that you should implement to perform inductive synthesis using PROSE: 
 
-+ ProseTutorial/grammar/substring.grammar - The syntax of the DSL that represents string transformations.
++ ProseTutorial/grammar/substring.grammar - The grammar of our DSL.
 
 + ProseTutorial/Semantics.cs - The semantics of our DSL.
 
 + ProseTutorial/WitnessFunctions.cs - Witness functions used by Prose to learn programs using examples.
 
-The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial in the SubstringTest.cs file. Finally, the ProseTutorialApp project contains a console application where you can provide new examples and inputs for the synthesis system that you will create. 
+The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial (see SubstringTest.cs). Finally, the ProseTutorialApp project contains a console application where you can provide new examples and inputs for the synthesis system that you will create. 
 
 2. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringPositiveAbsPos" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
@@ -44,10 +44,10 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 
 + Make sure the test case passes after the changes.  
 
-3. Now that the test case is passing, you can also check which programs were synthesized and provide more inputs to the these programs. 
+3. Now that the test case is passing, you can also check which programs were synthesized and provide more inputs to these programs. 
 
 + Set the ProseTutorialApp as StartUp project (Right-click on the project name -> Set as StartUp project)
-+ Open the Program.cs file in the ProseTutorialApp and the run it (Click on the Start button or press Ctrl + F10). 
++ Open the Program.cs file in the ProseTutorialApp and run it (Click on the Start button or press Ctrl + F10). 
 
 + Try to provide a new example for your system using a JSON object. Example: 
 
@@ -59,7 +59,7 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
-4 Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task, our synthesis engine fails to produce this program. Notice that the first example 16-Feb-2016 -> 16 is ambiguous. 16 can come from two different locations in the input string. Our witness function considers only the first match. Next we will see how to specify witness functions that can produce more than one spec for a given input state. 
+4 Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task, our synthesis engine fails to produce this program. Notice that the first example 16-Feb-2016 -> 16 is ambiguous. 16 can come from two different locations in the input string. Our witness function considers only the first match. Next, we will see how to specify witness functions that can produce more than one output specification for a given input state. 
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
@@ -70,23 +70,23 @@ Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 git checkout substring-part1b
 ```
 
-2. Update the witness functions of the substring positions to allow Disjunctive conditional specification. 
+2. Update the witness functions for the substring positions to allow Disjunctive conditional specification. 
 
 + Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
 
 Make sure that tests "TestLearnSubstringPositiveAbsPosSecOcurrence" and "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" pass. The test "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16".
 
-3. Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test will fail because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
+3. Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test fails because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
 4. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
 
 ## Part 1c: Supporting negative positions and ranking.
 
-1. Checkout the branch "substring-part1d". 
+1. Checkout the branch "substring-part1c". 
 
-2. The AbsPos operator refers to the 𝑘𝑡ℎ index in a given string from the left side.
+2. The AbsPos operator refers to the 𝑘𝑡ℎ index in a given string from the left side (See Semantics.cs).
 
-+ Edit the semantics of this operator to make it also refers to the 𝑘𝑡ℎ index in a given string from the right side, if the integer constant 𝑘 is negative. 
++ Edit the semantics of this operator in the Semantics.cs file to make it also refer to the 𝑘𝑡ℎ index in a given string from the right side if the integer constant 𝑘 is negative. 
 
 + Update the witness functions to reflect this change. 
 
@@ -103,24 +103,26 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 ## Part 1d: Ranking.
 
-1. Checkout the branch "substring-part1e".
+1. Checkout the branch "substring-part1d".
 
-+ Implement a ranking function in the RankingScore.cs file to make this test case pass. The idea is that your ranking function should prefer smaller absolute values than larger ones. 
+2. Implement a ranking function for AbsPos
 
-+ Make the test TestLearnSubstringNegativeAbsPosRanking passes.
++  Edit the default ranking function for AbsPos in the RankingScore.cs file. Your ranking function should prefer smaller absolute values for the constant k than larger ones. 
+
++ Make the test TestLearnSubstringNegativeAbsPosRanking pass.
  
-+ Run the test case "TestLearnSubstring". You will see that the test will fail because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
++ Run the test case "TestLearnSubstring". You will see that the test fails because there is no program in our DSL that can extract the last name for the two given inputs. In the next part of the tutorial, we will see how we can add an operator in our DSL to create programs that are expressive enough to perform this task. 
 
 2. The completed code for this part of the tutorial can be found in the branch "substring-part1d-complete".
 
 
 ## Part 2a: Supporting regular expressions.
 
-1. Checkout the branch "substring-part2a". The new version of our DSL contains the operator RelPos, which uses regular expressions to find indexes in the input string.
+1. Checkout the branch "substring-part2a". The new version of our DSL contains the operator RelPos, which uses regular expressions to find positions in the input string.
 
 + Run the test case "TestLearnSubstringTwoExamples". The test will fail because we did not implement the witness function for the RelPos operator. You should implement this function.
 
-+ make the test case passes.
++ Make sure the test case passes.
 
 + Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to ranking the programs that satisfy the examples in order to select a more robust program. 
 
@@ -132,9 +134,9 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 1. Checkout the branch "substring-part2b". 
 
-+ Modify the ranking functions in RankingScore.cs to make the test pass. The idea is to prefer RelPos to AbsPos. 
++ Modify the ranking functions in RankingScore.cs to make the test pass. The idea is to prefer RelPos over AbsPos. 
 
-+ make the test case "TestLearnSubstringOneExample" passes.
++ Make sure the test case "TestLearnSubstringOneExample" passes.
 
 2. The completed code for this part of the tutorial can be found in the branch "substring-part2b-complete".
 
