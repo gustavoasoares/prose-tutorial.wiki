@@ -4,6 +4,7 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 ## Part 0: Set up.
 
+1. Get Visual Studio.
 + Option 1: Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select the ".Net Desktop Development" box in the installation wizard). 
 
 + Option 2: Install the windows VM from this Official Microsoft link: https://developer.microsoft.com/en-us/windows/downloads/virtual-machines. This VM comes with VS installed. When you open VS 2017, it may say that your subscription is expired. Just sign in with your account (or sign up for free). 
