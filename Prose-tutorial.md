@@ -8,6 +8,7 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 OR, install the windows VM from this Official Microsoft link: https://developer.microsoft.com/en-us/windows/downloads/virtual-machines (This VM comes with VS installed.)
 
+
 2. Clone this repository: 
 
 ```
