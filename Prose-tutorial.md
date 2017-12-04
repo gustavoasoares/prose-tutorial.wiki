@@ -10,7 +10,7 @@ OR, install the windows VM from this Official Microsoft link: https://developer.
 2. Clone this repository: 
 
 ```
-https://github.com/gustavoasoares/prose-tutorial.git
+git clone https://github.com/gustavoasoares/prose-tutorial.git
 cd prose-tutorial
 ```
 
