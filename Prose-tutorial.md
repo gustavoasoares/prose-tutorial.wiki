@@ -66,16 +66,26 @@ Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 
 ## Part 1b: Disjunctive conditional specification.
 
-1. Checkout the "substring-part1b" branch. 
+1. Checkout the "substring-part1b-attempt1" branch. 
 ```
-git checkout substring-part1b
+git checkout substring-part1b-attempt1
 ```
 
-2. Update the witness functions for the substring positions to allow Disjunctive conditional specification. 
+2. Update the witness functions for the substring positions to allow Disjunctive specification. 
 
 + Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
 
-Make sure that tests "TestLearnSubstringPositiveAbsPosSecOcurrence" and "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" pass. The test "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp" checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16".
++ Make sure that tests "TestLearnSubstringPositiveAbsPosSecOcurrence" passes. 
+
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp". This test checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test will fail because PROSE learned four programs instead of two. The reason for that is that the sub problems for the start position and end position are not independent anymore since we added disjunctive witness function. For instance, although 1 and 10 are valid start positions, and 3 and 12 are valid end positions, Substring(v,1,12) is not a valid program. To avoid that, we need to implement conditional specifications. 
+
+3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-attempt1-complete".
+
+1. Checkout the "substring-part1b-attempt1" branch. 
+```
+git checkout substring-part1b-attempt1
+```
+   
 
 3. Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test fails because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
