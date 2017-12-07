@@ -93,7 +93,7 @@ git checkout substring-part1b-attempt2
 
 6. Run the test case "TestLearnSubstringNegativeAbsPos". You will see that the test fails because there is no program in our DSL that can extract the names for the two given inputs. In the next part of the tutorial, we will see how we can change the semantics of our AbsPos operator and its witness function to create programs that are expressive enough to perform this task. 
 
-7. The completed code for this part of the tutorial can be found in the branch "substring-part1b-complete".
+7. The completed code for this part of the tutorial can be found in the branch "substring-part1b-attempt2-complete".
 
 ## Part 1c: Supporting negative positions and ranking.
 
