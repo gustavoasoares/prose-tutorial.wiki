@@ -2,11 +2,11 @@ Welcome to the prose-tutorial wiki.
 
 In this tutorial, we will learn how to synthesize programs for learning string transformations. 
 
-## Part 0: Set up.
+## Part 0: Set up (Windows).
 
 If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
-1a. Windows: Get Visual Studio.
+1. Get Visual Studio.
 
 + Option 1: Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select the ".Net Desktop Development" box in the installation wizard). 
 
@@ -14,16 +14,7 @@ If you get stuck at any of the steps in this section, please send an email to Gu
 
 + Option 3: Install the windows VM from this Official Microsoft link: https://developer.microsoft.com/en-us/windows/downloads/virtual-machines. This VM comes with VS installed. When you open VS 2017, it may say that your subscription is expired. Just sign in with your account (or sign up for free). 
 
-1b. Linux, Mac: Get Visual Studio Code. 
-
-+ Download and install VS Code (https://code.visualstudio.com/Download)
-
-+ Install .Net core SDK (https://code.visualstudio.com/Download)
-
-+ Install VS Code extension for C#. (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
-
 2. Clone this repository: 
-
 
 ```
 git clone https://github.com/gustavoasoares/prose-tutorial.git
@@ -33,8 +24,41 @@ cd prose-tutorial
 3. Open the project solution (ProseTutorial.sln) in Visual Studio.
 
 4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
+
+## Part 0: Set up (Linux and Mac).
+
+If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
+
+1. Linux, Mac: Get Visual Studio Code. 
+
++ Download and install VS Code (https://code.visualstudio.com/Download)
+
++ Install .Net core SDK (https://code.visualstudio.com/Download)
+
++ Install VS Code extension for C#. (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
+
+2. Clone this repository: 
+
+```
+git clone https://github.com/gustavoasoares/prose-tutorial.git
+git checkout vscode-substring-part2b-complete
+cd prose-tutorial
+```
++ Use the prefix "vscode-" to access the branches that are compatible with VS Code. 
+
+3. Open the prose-tutorial folder in VS Code:
+
++ Open VS Code
+
++ Choose "Open Folder" and select the "prose-tutorial" folder. 
+
+
+4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
+
+
  
 ## Part 1a: Writing your first witness function.
+
 
 1. Checkout the "substring-part1a" ("v15-substring-part1a" if you use VS2015) branch. 
 ```
@@ -156,7 +180,6 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 + Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to ranking the programs that satisfy the examples in order to select a more robust program. 
 
 2. The completed code for this part of the tutorial can be found in the branch "substring-part2a-complete".
-
 
 
 ## Part 2b: Ranking for regular expressions.
