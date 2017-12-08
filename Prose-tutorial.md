@@ -6,14 +6,24 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
-1. Get Visual Studio.
+1a. Windows: Get Visual Studio.
+
 + Option 1: Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select the ".Net Desktop Development" box in the installation wizard). 
 
 + Option 2: Download Visual Studio 2015. Visual Studio 2017 requires .Net Framework 4.6, which may require Windows 8 or above. In case you cannot use VS 2017, you can still use VS 2015. However, the latest version of PROSE is currently not compatible with VS 2015. Therefore, you will need to work on different branches of this repository. These branches use an earlier version of PROSE and are prefixed with "v15-". For example: branch "v15-substring-part1a" uses PROSE 1.1.0 and works on VS2015 and VS2017, and branch "substring-part1a" uses PROSE 4.0.0 and only works on VS2017.    
 
 + Option 3: Install the windows VM from this Official Microsoft link: https://developer.microsoft.com/en-us/windows/downloads/virtual-machines. This VM comes with VS installed. When you open VS 2017, it may say that your subscription is expired. Just sign in with your account (or sign up for free). 
 
+1b. Linux, Mac: Get Visual Studio Code. 
+
++ Download and install VS Code (https://code.visualstudio.com/Download)
+
++ Install .Net core SDK (https://code.visualstudio.com/Download)
+
++ Install VS Code extension for C#. (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
+
 2. Clone this repository: 
+
 
 ```
 git clone https://github.com/gustavoasoares/prose-tutorial.git
