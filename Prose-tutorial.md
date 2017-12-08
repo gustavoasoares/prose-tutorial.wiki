@@ -41,8 +41,8 @@ If you get stuck at any of the steps in this section, please send an email to Gu
 
 ```
 git clone https://github.com/gustavoasoares/prose-tutorial.git
-git checkout vscode-substring-part2b-complete
 cd prose-tutorial
+git checkout vscode-substring-part2b-complete
 ```
 + Use the prefix "vscode-" to access the branches that are compatible with VS Code. 
 
