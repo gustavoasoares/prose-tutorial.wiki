@@ -33,7 +33,7 @@ If you get stuck at any of the steps in this section, please send an email to Gu
 
 + Download and install VS Code (https://code.visualstudio.com/Download)
 
-+ Install .Net core SDK (https://code.visualstudio.com/Download)
++ Install .Net core SDK (https://www.microsoft.com/net/download/linux)
 
 + Install VS Code extension for C#. (https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 
