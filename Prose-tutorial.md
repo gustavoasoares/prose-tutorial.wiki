@@ -52,11 +52,32 @@ cd prose-tutorial
 
 + Choose "Open Folder" and select the "prose-tutorial" folder. 
 
++ VS Code may show a warning at the top of the screen about missing dependences. Click on "yes" to install them. 
 
-4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
+4. Building the project: 
 
++ Open the VS Code terminal: View -> Integrated Terminal (or Ctrl+`) 
 
- 
+```
+dotnet build 
+```
+
+5. Running the tests 
+
++ Open the VS Code terminal: View -> Integrated Terminal (or Ctrl+`) 
+
+```
+dotnet test 
+```
+
+5. Running the console application 
+
++ Open the VS Code terminal: View -> Integrated Terminal (or Ctrl+`) 
+
+```
+cd ProseTutorial
+dotnet run 
+``` 
 ## Part 1a: Writing your first witness function.
 
 
