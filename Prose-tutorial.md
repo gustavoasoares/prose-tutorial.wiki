@@ -4,7 +4,7 @@ In this tutorial, we will learn how to synthesize programs for learning string t
 
 ## Part 0: Set up.
 
-If you get stuck in any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
+If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
 1. Get Visual Studio.
 + Option 1: Download Visual Studio 2017 Community: https://www.visualstudio.com/downloads/ (Be sure to select the ".Net Desktop Development" box in the installation wizard). 
