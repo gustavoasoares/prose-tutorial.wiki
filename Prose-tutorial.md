@@ -29,8 +29,6 @@ cd prose-tutorial
 
 If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
-1. Linux, Mac: Get Visual Studio Code. 
-
 + Download and install VS Code (https://code.visualstudio.com/Download)
 
 + Install .Net core SDK (https://www.microsoft.com/net/download/linux)
