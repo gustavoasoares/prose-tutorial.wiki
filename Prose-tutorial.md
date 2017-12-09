@@ -2,7 +2,7 @@ Welcome to the prose-tutorial wiki.
 
 In this tutorial, we will learn how to synthesize programs for learning string transformations. 
 
-## Part 0: Set up (Windows).
+## Set up (Windows).
 
 If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
@@ -25,15 +25,11 @@ cd prose-tutorial
 
 4. Build the project: Solution Explorer -> Right-Click on Solution 'ProseTutorial' -> Build 
 
-## Part 0: Set up (Linux and Mac).
+## Set up (Linux and Mac).
 
 If you get stuck at any of the steps in this section, please send an email to Gustavo Soares at gsoares@microsoft.com and Sumit Gulwani at sumitg@microsoft.com.
 
 1. Linux, Mac: Get Visual Studio Code. 
-
-+ Option 1: Download this [VirtualBox Ubuntu VM](https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls) 
-
-+ Option 2: 
 
 + Download and install VS Code (https://code.visualstudio.com/Download)
 
@@ -74,7 +70,7 @@ dotnet build
 dotnet test 
 ```
 
-5. Running the console application 
+6. Running the console application 
 
 + Open the VS Code terminal: View -> Integrated Terminal (or Ctrl+`) 
 
@@ -82,6 +78,24 @@ dotnet test
 cd ProseTutorial
 dotnet run 
 ``` 
+## Set up (Ubuntu Virtual Machine)
+
+1. Download the virtual machine image. 
+
++ Download this [VirtualBox Ubuntu VM](https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls) 
+
++ Open Virtual and import the virtual machine imagine
+
++ VM username: prose
+
++ VM password: PROSEtutorial 
+
++ Open Visual Studio Code by clicking on its icon on the left bar
+
++ Open the folder: /home/prose/git/prose-tutorial
+
++ Follow the steps 4-6 of the previous section to build, test, and run the solution.
+
 ## Part 1a: Writing your first witness function.
 
 
