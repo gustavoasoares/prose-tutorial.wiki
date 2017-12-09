@@ -78,8 +78,6 @@ dotnet run
 ``` 
 ## Set up (Ubuntu Virtual Machine)
 
-1. Download the virtual machine image. 
-
 + Download this [VirtualBox Ubuntu VM](https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls) 
 
 + Open Virtual and import the virtual machine imagine
