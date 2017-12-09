@@ -80,17 +80,19 @@ dotnet run
 
 + Download this [VirtualBox Ubuntu VM](https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls) 
 
-+ Open Virtual and import the virtual machine imagine
++ Open VirtualBox and import the VM file.
 
 + VM username: prose
 
 + VM password: PROSEtutorial 
 
-+ Open Visual Studio Code by clicking on its icon on the left bar
++ Open Visual Studio Code by clicking on its icon in the left bar
 
-+ Open the folder: /home/prose/git/prose-tutorial
++ Open the folder /home/prose/git/prose-tutorial in VS Code
 
 + Follow the steps 4-6 of the previous section to build, test, and run the solution.
+
++ use the prefix "vscode-" to access the branches that are compatible with VS code. 
 
 ## Part 1a: Writing your first witness function.
 
