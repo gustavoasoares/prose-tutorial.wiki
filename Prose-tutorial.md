@@ -31,7 +31,7 @@ If you get stuck at any of the steps in this section, please send an email to Gu
 
 1. Linux, Mac: Get Visual Studio Code. 
 
-+ Option 1: Download this VirtualBox Ubuntu VM: https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls 
++ Option 1: Download this [VirtualBox Ubuntu VM](https://1drv.ms/u/s!AoeilsH6gV5HrwPQk46E8_2Jkwls) 
 
 + Option 2: 
 
