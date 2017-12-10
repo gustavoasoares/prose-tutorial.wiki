@@ -94,6 +94,8 @@ dotnet run
 
 + use the prefix "vscode-" to access the branches that are compatible with VS code. 
 
++ see this [video tutorial](https://1drv.ms/v/s!AoeilsH6gV5HrwScs3CqTXne5Qi7) showing how to work on this virtual machine. 
+
 ## Part 1a: Writing your first witness function.
 
 
