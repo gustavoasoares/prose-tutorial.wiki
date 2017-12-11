@@ -104,7 +104,7 @@ dotnet run
 git checkout substring-part1a
 ```
 
-The solution 'ProseTutorial' contains tree projects. The first project, ProseTutorial, contains the components that you should implement to perform inductive synthesis using PROSE: 
+The solution 'ProseTutorial' contains three projects. The first project, ProseTutorial, contains the components that you should implement to perform inductive synthesis using PROSE: 
 
 + ProseTutorial/grammar/substring.grammar - The grammar of our DSL.
 
@@ -112,7 +112,7 @@ The solution 'ProseTutorial' contains tree projects. The first project, ProseTut
 
 + ProseTutorial/WitnessFunctions.cs - Witness functions used by Prose to learn programs using examples.
 
-The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial (see SubstringTest.cs). Finally, the ProseTutorialApp project contains a console application where you can provide new examples and inputs for the synthesis system that you will create. 
+The second project, ProseTutorial.Tests, contains the test cases that we will use to guide the tutorial (see SubstringTest.cs). Finally, the ProseTutorialApp project contains a console application where you can try out the synthesis system that you have created on new tasks (by providing input-output examples to  synthesize a program for a task and then checking the behavior of the synthesized program on new test inputs).
 
 2. Open the SubstringTest.cs file and run the testcase "TestLearnSubstringPositiveAbsPos" (Right-Click on the test case -> Run Tests). It should fail. This test case learns a substring program from an example and test whether the actual output of the program matches the expected one. 
 
@@ -137,7 +137,7 @@ The second project, ProseTutorial.Tests, contains the test cases that we will us
 ```
 Substring(v, AbsPos(v, 2), AbsPos(v, 16))
 ```
-4 Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test will fail. Although our DSL can express a program to perform this task, our synthesis engine fails to produce this program. Notice that the first example 16-Feb-2016 -> 16 is ambiguous. 16 can come from two different locations in the input string. Our witness function considers only the first match. Next, we will see how to specify witness functions that can produce more than one output specification for a given input state. 
+4 Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrence". You will see that the test fails. Although our DSL can express a program to perform this task, our synthesis engine fails to produce this program. Notice that the first example 16-Feb-2016 -> 16 is ambiguous. 16 can come from two different locations in the input string. Our witness function considers only the first match. Next, we will see how to specify witness functions that can produce more than one output specification for a given input state. 
 
 5. The completed code for this part of the tutorial can be found in the branch "substring-part1a-complete".
 
@@ -152,9 +152,9 @@ git checkout substring-part1b-attempt1
 
 + Go to the WitnessFunctions class and update the Substring witness functions. Follow the hints and the TODO comments to do so.
 
-+ Make sure that tests "TestLearnSubstringPositiveAbsPosSecOcurrence" passes. 
++ Make sure that the test "TestLearnSubstringPositiveAbsPosSecOcurrence" passes. 
 
-+ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp". This test checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test will fail because PROSE learned four programs instead of two. The reason for that is that the sub problems for the start position and end position are not independent anymore since we added disjunctive witness function. For instance, although 1 and 10 are valid start positions, and 3 and 12 are valid end positions, Substring(v,1,12) is not a valid program. To avoid that, we need to implement conditional specifications. 
++ Run the test case "TestLearnSubstringPositiveAbsPosSecOcurrenceOneExp". This test checks if PROSE learns exactly two substring programs given the example "16-Feb-2016" -> "16". The test will fail because PROSE learned four programs instead of two. The reason for this is that the sub-problems for the start position and end position are not independent any more since we added disjunctive witness function. For instance, although 1 and 10 are valid start positions, and 3 and 12 are valid end positions, Substring(v,1,12) is not a valid program. To avoid that, we need to implement conditional specifications. 
 
 3. The completed code for this part of the tutorial can be found in the branch "substring-part1b-attempt1-complete".
 
@@ -189,7 +189,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 ```
 + The test case TestLearnSubstringNegativeAbsPos should pass.  
 
-3. Notice that it was necessary two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
+3. Notice that it was necessary to provide two examples in this test case. If you try to use only one test case, your system will not produce the correct program. Try to do that by running the test case TestLearnSubstringNegativeAbsPosRanking. This test case should fail. 
 
 4. The completed code for this part of the tutorial can be found in the branch "substring-part1c-complete".
 
@@ -197,7 +197,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 1. Checkout the branch "substring-part1d".
 
-2. Implement a ranking function for AbsPos
+2. Implement a ranking function for AbsPos.
 
 +  Edit the default ranking function for AbsPos in the RankingScore.cs file. Your ranking function should prefer smaller absolute values for the constant k than larger ones. 
 
@@ -216,7 +216,7 @@ Substring(v, AbsPos(v, 2), AbsPos(v, -2))
 
 + Make sure the test case passes.
 
-+ Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to ranking the programs that satisfy the examples in order to select a more robust program. 
++ Run the test case "TestLearnSubstringOneExample". You will see that the test will fail because we did not return the correct program given just a single example. In the next part of the tutorial, we will see how we can write RankingFunctions to rank the programs that satisfy the examples in order to select a more robust program. 
 
 2. The completed code for this part of the tutorial can be found in the branch "substring-part2a-complete".
 
